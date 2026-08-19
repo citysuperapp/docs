@@ -1,6 +1,6 @@
 ![logo](_assets/super-icon.png)
 
-# <span style="color:white">City Super App</span>
+# <span style="color:white">City Rewards X</span>
 
 > <span style="color:white">Download UAT apps</span>
 
@@ -8,7 +8,7 @@
 
 
 <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center;">
-  <a href="https://static.getmya.io/pub/apps/super/apk/super-uat.apk">
+  <a href="https://apps.getmya.io/s/sxJk" target="_blank" rel="noopener noreferrer">
     <img src="_assets/android-icon.png" width="200">
   </a>
   <a href="https://testflight.apple.com/join/t6vE9rZF" target="_blank" rel="noopener noreferrer">
