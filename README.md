@@ -1,6 +1,6 @@
-# City Super App Integration
+# City Rewards X Integration
 
-This is a guide for integrating your service into City Super App.
+This is a guide for integrating your service into City Rewards X.
 
 With few simple steps, you can have your mini app up and running right away.
 
