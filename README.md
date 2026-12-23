@@ -1,12 +1,17 @@
-# City Rewards X Integration
+<div class="intro">
+  <p>City Rewards X</p>
+  <h1>Developer guides</h1>
+  <p>Connect your mini app or point-of-sale system to City Rewards X.</p>
+</div>
 
-This is a guide for integrating your service into City Rewards X.
+# CRX Open API <!-- {docsify-ignore-all} -->
 
-With few simple steps, you can have your mini app up and running right away.
+Build a mini app, request user consent and accept payments through the City Rewards X cashier. Confirm orders on your server before issuing receipts.
 
-![image-20250930150032320](_assets/image-20250930150032320.png)
+[Set up the IDE](/miniappide.md) [API Reference](https://crx-openapi.apifox.cn "CRX Open API reference")
 
+# POS API
 
-| Order confirmation | Paying | Payment completed |
-|---------|---------|---------|
-| ![](_assets/super-orderconfirm.PNG) | ![](_assets/super-paying.PNG) | ![](_assets/super-payok.PNG) |
+Identify customers at checkout, preview promotions, reconcile split payments and submit sales for rewards. Test card operations and payment recovery in UAT.
+
+[Set up POS access](/pos/environments.md) [API Reference](https://crx-posapi.apifox.cn "POS API reference")

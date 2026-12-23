@@ -1,12 +1,20 @@
-* [Get Started](/)
+- [Overview](/)
 
-* [Mini App IDE](miniappide.md)
+**CRX Open API**
 
-* [User Authorization](auth.md)
+- [Mini App IDE](/miniappide.md)
+- [User Authorization](/auth.md)
+- [Payment Integration](/pay.md)
+- [API Reference](https://crx-openapi.apifox.cn "CRX Open API reference")
 
-* [Payment Integration](pay.md)
+**POS API**
 
-* [City Open API](https://static.getmya.io/apidoc/SuperOpenAPI.html)
-
-* 
-
+- [Environments & Access](/pos/environments.md)
+- [Authentication](/pos/authentication.md)
+- [Request Signing](/pos/signing.md)
+- [Checkout Flow](/pos/checkout.md)
+- [Card Operations](/pos/cards.md)
+- [Endpoints & Permissions](/pos/endpoints.md)
+- [Payment Examples](/pos/examples.md)
+- [Operations & UAT](/pos/uat.md)
+- [API Reference](https://crx-posapi.apifox.cn "POS API reference")
