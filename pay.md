@@ -8,7 +8,7 @@ Mini App (DSL), H5 Online and H5 Offline open the cashier inside CRX with `trans
 sequenceDiagram
     accTitle: Checkout inside CRX
     accDescr: A mini app or H5 page opens the cashier with a prepay number. The merchant verifies the order through the API before issuing a receipt.
-    actor U as Customer
+    participant U as Customer
     participant F as Mini App or H5
     participant C as CRX app
     participant B as Your server

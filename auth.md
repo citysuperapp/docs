@@ -6,7 +6,7 @@ Use authorization to sign a CRX customer in to your service. The frontend obtain
 sequenceDiagram
     accTitle: User authorization inside CRX
     accDescr: CRX gives the frontend a one-time code. The merchant server exchanges it for a token and creates a customer session.
-    actor U as Customer
+    participant U as Customer
     participant F as Mini App or H5
     participant C as CRX app
     participant B as Your server
