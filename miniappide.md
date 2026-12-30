@@ -1,5 +1,9 @@
-# Mini App IDE
+# Mini App (DSL) & IDE
+
+Choose this route when you want to build with mini app pages, components and lifecycle hooks. A DSL project uses the mini app runtime inside CRX. If you already have HTML, CSS and JavaScript, see [H5 Online](/h5-online.md) and [H5 Offline](/h5-offline.md).
+
 ## Install IDE
+
 Download Mini App IDE for your operating system.
 
 [Windows](https://static.getmya.io/pub/miniapp/ide/MiniProgramStudio-3.8.3-dev.1035-x64.exe)
@@ -63,6 +67,20 @@ Scan the QR code with City Rewards X on your phone.
 When the preview is ready, click **Upload Version** to submit your mini app for Open Platform review.
 
 ![ide-upload](_assets/ide-upload.png)
+
+## Call CRX from a page
+
+Call CRX actions from an initialized page with `my.call`. This example opens consent when a customer chooses to sign in. Provide the session and error handlers described in [User Authorization](/auth.md).
+
+```javascript
+Page({
+  signIn() {
+    my.call('getSuperAuthCode', { scopes: 'userinfo,openid' }, handleAuth);
+  }
+});
+```
+
+Bind the sign-in button to `signIn`. Disable it while authorization is in progress. Use the page's `onShow` hook to refresh any pending payment from your backend when the customer returns.
 
 ## Write mini app code
 
@@ -129,4 +147,4 @@ For the full list, see the [JSAPI Reference](https://miniprogram.alipay.com/docs
 
 
 
-Next: [User Authorization](/auth.md)
+[Compare JSAPI calls](/jsapi.md) · [User Authorization](/auth.md) · [Payment Integration](/pay.md)

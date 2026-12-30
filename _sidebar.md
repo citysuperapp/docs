@@ -2,9 +2,14 @@
 
 **CRX Open API**
 
-- [Mini App IDE](/miniappide.md)
+- [Choose an Integration](/integration.md)
+- [Mini App (DSL) & IDE](/miniappide.md)
+- [H5 Online](/h5-online.md)
+- [H5 Offline](/h5-offline.md)
+- [Calling JSAPIs](/jsapi.md)
 - [User Authorization](/auth.md)
 - [Payment Integration](/pay.md)
+- [Standalone App Payments](/deep-link.md)
 - [API Reference](https://crx-openapi.apifox.cn "CRX Open API reference")
 
 **POS API**

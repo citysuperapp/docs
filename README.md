@@ -1,14 +1,14 @@
 <div class="intro">
   <p>City Rewards X</p>
   <h1>Developer guides</h1>
-  <p>Connect your mini app or point-of-sale system to City Rewards X.</p>
+  <p>Connect a mini app, website, standalone mobile app or point-of-sale system to City Rewards X.</p>
 </div>
 
 # CRX Open API <!-- {docsify-ignore-all} -->
 
-Build a mini app, request user consent and accept payments through the City Rewards X cashier. Confirm orders on your server before issuing receipts.
+Run a Mini App (DSL), H5 Online or H5 Offline inside CRX for user authorization and checkout. A standalone mobile app can open CRX just for payment and receive a link back.
 
-[Set up the IDE](/miniappide.md) [API Reference](https://crx-openapi.apifox.cn "CRX Open API reference")
+[Compare options](/integration.md) [Standalone app payments](/deep-link.md) [API Reference](https://crx-openapi.apifox.cn "CRX Open API reference")
 
 # POS API
 

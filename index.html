@@ -5,12 +5,13 @@
   <title>City Rewards X Developer Guides</title>
   <link rel="icon" href="favicon.ico" type="image/x-icon">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Integrate City Rewards X with a mini app or a point-of-sale system using CRX Open API and POS API.">
+  <meta name="description" content="Integrate City Rewards X with a Mini App (DSL), H5 Online, H5 Offline, standalone app payments or a point-of-sale system using CRX Open API and POS API.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
   <link rel="stylesheet" href="_assets/docs.css">
 </head>
 <body>
   <div id="app"></div>
+  <script src="_assets/diagrams.js"></script>
   <script>
     window.$docsify = {
       name: 'CRX Docs',
@@ -19,6 +20,21 @@
       subMaxLevel: 2,
       themeColor: '#7035bd',
       auto2top: true,
+      plugins: [renderDiagrams, function (hook) {
+        hook.doneEach(function () {
+          // Reuse column headings when comparison rows stack on narrow screens.
+          document.querySelectorAll('body:not([data-page^="pos/"]) .markdown-section table').forEach(table => {
+            const headers = table.querySelectorAll('thead th')
+            if (headers.length < 3 || table.querySelector('img')) return
+            table.classList.add('comparison')
+            table.querySelectorAll('tbody tr').forEach(row => {
+              Array.from(row.cells).forEach((cell, i) => {
+                if (i > 0) cell.dataset.label = headers[i].textContent
+              })
+            })
+          })
+        })
+      }],
     }
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
